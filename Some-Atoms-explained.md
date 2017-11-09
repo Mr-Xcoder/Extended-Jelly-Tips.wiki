@@ -8,4 +8,4 @@ This is a dyad which typically takes two arguments: two arrays, and gives the fi
 
 #### Uneval (`Ṿ`)
 
-This basically converts its arguments to a String, but its description from the Atoms page is quite weird.
+This basically converts its argument to a String, but its description from the Atoms page is quite weird.
