@@ -1,4 +1,4 @@
-### List of helpful resources
+## List of helpful resources
 
 + [Atoms](https://github.com/DennisMitchell/jelly/wiki/Atoms).
 
