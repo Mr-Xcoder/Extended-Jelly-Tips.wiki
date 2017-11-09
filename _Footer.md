@@ -1,1 +1,1 @@
-The wiki is best viewed with [this userscript](https://gist.githubusercontent.com/DennisMitchell/c9d0bc822635e31d4dc3/raw).
+The wiki is best viewed with [this user script](https://gist.githubusercontent.com/DennisMitchell/c9d0bc822635e31d4dc3/raw) (courtesy of Dennis).
