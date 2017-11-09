@@ -1,0 +1,1 @@
+The wiki is best viewed with [this userscript](https://gist.githubusercontent.com/DennisMitchell/c9d0bc822635e31d4dc3/raw).
