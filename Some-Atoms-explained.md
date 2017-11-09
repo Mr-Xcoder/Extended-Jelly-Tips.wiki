@@ -12,7 +12,7 @@ This basically converts its argument to a String, but its description from the A
 
 #### Cartesian Product (`p` or `Œp`) and Cartesian Power (`ṗ`)
 
-+ `p` is a dyad which returns the [Cartesian product](https://www.google.ro/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0ahUKEwiIg-rcurLXAhWDDcAKHed1B1QQFggvMAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCartesian_product&usg=AOvVaw0PjrsSpz58JAf2DTcDcdlH) of its arguments. It basically returns the list of all the tuples **(a, b)** such that **a** is an element of **x** and **b** is an element of **y**.
++ `p` is a dyad which returns the [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product) of its arguments. It basically returns the list of all the tuples **(a, b)** such that **a** is an element of **x** and **b** is an element of **y**.
 
 + `Œp` gets all combinations of **z**, which have the same length as **z**. [Try it online!](https://tio.run/##y0rNyan8///opIL///9HG@oY6ZjGAgA) to get the hang of it.
 
