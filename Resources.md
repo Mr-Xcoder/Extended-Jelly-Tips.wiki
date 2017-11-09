@@ -14,6 +14,6 @@
 
 + [Code Page Keyboard](http://mego.github.io/CodePageKeyboard/) (courtesy of [Mego](https://github.com/Mego)).
 
-+ [Optimised Jelly String Compressor](https://codegolf.stackexchange.com/a/145327/59487).
++ [Optimised Jelly String Compressor](https://codegolf.stackexchange.com/a/145327/59487) + [Jelly Tips Thread](https://codegolf.stackexchange.com/questions/70916/tips-for-golfing-in-jelly).
 
 Some are borrowed from the [Jelly repository](https://github.com/DennisMitchell/jelly) itself, and some taken from the [Jelly HyperTraining website](https://golfingsuccess.github.io/jelly-hypertraining/).
