@@ -1,6 +1,6 @@
 ## Some Atoms explained (WIP)
 
-Jelly has many, *many* built-in functions called **Atoms**. Some of them are pretty easy to understand since they perform basic tasks, but some are harder to get at first sight. On this page, we'll explain how certain atoms work, as well as when and how they should be used. 
+Jelly has *many, many* built-in functions called **Atoms**. Some of them are pretty easy to understand since they perform basic tasks, but some are harder to get at first sight. On this page, we'll explain how certain atoms work, as well as when and how they should be used. 
 
 #### Mold (`ṁ`)
 
