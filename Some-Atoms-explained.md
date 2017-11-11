@@ -14,7 +14,7 @@ For example, applied on `[[[5, 6, 7]], [4, 3]]`, this returns `[[5, 6, 7], 4, 3]
 
 #### Divmod (`d`)
 
-This is a dyad that returns the list formed by the integer part of the division of **x** by **y**, as well as its remainder. Basically **[x : y, x % y]**.
+This is a dyad that returns the list formed by the integer part of the division of **x** by **y**, as well as its remainder. Basically **[⌊x / y⌋, x % y]**, or using Jelly-like syntax **[x : y, x % y]**.
 
 #### Mold (`ṁ`)
 
