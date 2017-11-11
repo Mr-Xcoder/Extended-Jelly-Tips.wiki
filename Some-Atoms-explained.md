@@ -4,7 +4,7 @@ Jelly has *many, many* built-in functions called **Atoms**. Some of them are pre
 
 #### Any and all (`Ȧ`)
 
-This is a monad that returns **0** iff **z** is empty or contains any falsy value when it's flattened, **1** otherwise.
+This is a monad that returns **0** iff **z** is empty or contains any falsy value (`0 / 0.0, "", []`) when it's flattened, **1** otherwise.
 
 #### Tighten (`Ẏ`)
 
