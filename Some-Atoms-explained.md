@@ -6,6 +6,10 @@ Jelly has *many, many* built-in functions called **Atoms**. Some of them are pre
 
 This is a monad that returns **0** iff **z** is empty or contains any falsy value when it's flattened, **1** otherwise.
 
+#### Tighten (`Ẏ`)
+
+This is a monad that returns **z** flattened by 1 level of nesting. For example, applied on `[[[5, 6, 7]], [4, 3]]`, this returns `[[5, 6, 7], 4, 3]` --- [Try it online!](https://tio.run/##y0rNyan8///hrr7///9HR0eb6iiY6SiYx8bqKESb6CgYx8YCAA)
+
 #### Mold (`ṁ`)
 
 This is a dyad which typically takes two arguments: two arrays, and gives the first one the same shape (element distribution) as the other one. To understand it a bit better, you can [Try it online!](https://tio.run/##y0rNyan8///hzsb///9HG@oY65jqmOmY61joWOoY6BgaxP6PjjYCiprE6kSb6JgBSTMdU1OggFFsLAA)
