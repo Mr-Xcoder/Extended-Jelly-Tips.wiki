@@ -2,6 +2,10 @@
 
 Jelly has *many, many* built-in functions called **Atoms**. Some of them are pretty easy to understand since they perform basic tasks, but some are harder to get at first sight. On this page, we'll explain how certain atoms work, as well as when and how they should be used. 
 
+#### Transpose with filler (`z`)
+
+This is a dyad which returns the transpose (columns) of **x**, but filled **y** where certain elements are missing, up to the length of the longest column of **x**. To understand its functionality better, you can [Try it online!](https://tio.run/##y0rNyan8/7/K4P///9HRhjpGOsY6JjqmsToQNozWMYmNBQA)
+
 #### Any and all (`Ȧ`)
 
 This is a monad that returns **0** iff **z** is empty or contains any falsy value when flattened, **1** otherwise.
