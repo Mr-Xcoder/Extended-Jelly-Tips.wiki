@@ -2,6 +2,10 @@
 
 Jelly has *many, many* built-in functions called **Atoms**. Some of them are pretty easy to understand since they perform basic tasks, but some are harder to get at first sight. On this page, we'll explain how certain atoms work, as well as when and how they should be used. 
 
+#### Any and all (`Ȧ`)
+
+This is a monad that returns **0** iff **z** is empty or contains any falsy value when it's flattened, **1** otherwise.
+
 #### Mold (`ṁ`)
 
 This is a dyad which typically takes two arguments: two arrays, and gives the first one the same shape (element distribution) as the other one. To understand it a bit better, you can [Try it online!](https://tio.run/##y0rNyan8///hzsb///9HG@oY65jqmOmY61joWOoY6BgaxP6PjjYCiprE6kSb6JgBSTMdU1OggFFsLAA)
