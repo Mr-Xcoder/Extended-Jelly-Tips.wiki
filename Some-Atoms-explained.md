@@ -42,7 +42,7 @@ This is very helpful when trying to convert an integer to a certain base, but al
 
 #### Indexing (`ị`)
 
-To begin with, Jelly is *1-indexed*. This means that element at index **1** is the first element of a list, while the element at index **0** is the last one. The dyad `ị` is very useful in Jelly, and thus I want to explain it thoroughly. Let's analyse its description from the atoms page:
+To begin with, Jelly is *1-indexed*. This means that the element at index **1** is the first element of a list, while the element at index **0** is the last one. The dyad `ị` is very useful in Jelly, and thus I want to explain it thoroughly. Let's analyse its description from the atoms page:
 
 > Return the element of **y** at index **x % len(y)**. If **floor(x) and ceil(x)** aren't equal, return the elements of **y** at indices **floor(x) % len(y)** and **ceil(x) % len(y)**.
 
