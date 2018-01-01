@@ -35,3 +35,7 @@ This basically converts its argument to a String, but its description from the A
 + `Œp` gets all combinations of **z**, which have the same length as **z**. [Try it online!](https://tio.run/##y0rNyan8///opIL///9HG@oY6ZjGAgA) to get the hang of it.
 
 + `ṗ` is a dyad which returns all possible lists of length **y** filled with elements of **x**. Since it is quite hard to describe it properly, [Try it online!](https://tio.run/##y0rNyan8///hzunG////jzbUMdIx1jHRMY0FAA) also helps!
+
+#### Base decompression (`ṃ`)
+
+This is very helpful when trying to convert an integer to a certain base, but also replacing plain numerical values with letter or whatever else you want to transliterate to. For example, if you want to convert the integer **120** to binary, but instead of `1111000`, you want to get `AAAABBB`, you can use `120ṃ“AB”` ([Try it online!](https://tio.run/##y0rNyan8/9/QyODhzuZHDXMcnR41zP3/HwA "Jelly – Try It Online")). Another use case is converting to another base, but by using the letters in that base instead of a list of integers. For instance, if you want to convert **111** to hexadecimal, but using the hex digits, you might want to do the following: `111ṃØH`, and instead of `[6, 15]`, you get `5E` ([Try it online!](https://tio.run/##y0rNyan8/9/Q0PDhzubDMzz@/wcA "Jelly – Try It Online"))
