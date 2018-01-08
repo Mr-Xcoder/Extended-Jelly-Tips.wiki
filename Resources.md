@@ -12,7 +12,7 @@
 
 + [Compressing Numbers to 3-byte literals](https://tio.run/##y0rNyan8/z/e3NTg8ERrh0cNcx817j201eDI/kNbgayKo3uCtE9sT3U4tNWe6@GOZiNTg4e7uw/P8OLSNjOyAOppR@g5PBGuJR5IVyZDdHEd6XrUuOfhjnknlj/cueDQ1iP7////b2wENAkA).
 
-+ [Jelly Smart Keyboard](https://mr-xcoder.github.io/Smart-Typing.github.io/) (courtesy of [Mr-Xcoder](https://codegolf.stackexchange.com/users/59487/mr-xcoder?tab=profile))
++ [Jelly Smart Keyboard](https://mr-xcoder.github.io/Smart-Typing.github.io/) (courtesy of [Mr. Xcoder](https://codegolf.stackexchange.com/users/59487/mr-xcoder?tab=profile))
 
 + [Optimised Jelly String Compressor](https://codegolf.stackexchange.com/a/145327/59487) + [Jelly Tips Thread](https://codegolf.stackexchange.com/questions/70916/tips-for-golfing-in-jelly).
 
