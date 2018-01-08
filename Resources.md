@@ -14,6 +14,8 @@
 
 + [Jelly Smart Keyboard](https://mr-xcoder.github.io/Smart-Typing.github.io/) (courtesy of [Mr. Xcoder](https://codegolf.stackexchange.com/users/59487/mr-xcoder?tab=profile))
 
++ [Code Page Keyboard](http://mego.github.io/CodePageKeyboard/) (courtesy of [Mego](https://codegolf.stackexchange.com/users/45941/mego))
+
 + [Optimised Jelly String Compressor](https://codegolf.stackexchange.com/a/145327/59487) + [Jelly Tips Thread](https://codegolf.stackexchange.com/questions/70916/tips-for-golfing-in-jelly).
 
 Some are borrowed from the [Jelly repository](https://github.com/DennisMitchell/jelly) itself, and some taken from the [Jelly HyperTraining website](https://golfingsuccess.github.io/jelly-hypertraining/).
